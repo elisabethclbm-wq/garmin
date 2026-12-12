@@ -1,0 +1,13 @@
+One of our team members was out capturing data with a cricket radar prototype the day before he left on holiday.
+
+Before he signed off, he just sent us a few JSON files, along with a message saying "It works!".
+
+What can you learn from the data that he shared? What do you think the radar will be able to do?
+
+Send your answer to recruitmentSTE@garmin.com, along with your CV and academic record. In the email subject, please include your name and the position you're applying for.
+
+Please also fill in the application form if you haven't yet: https://forms.cloud.microsoft/r/HjB5rSTVbH
+
+Feel free to use AI tools to help you, but please include any source code and information that will show us your thinking in solving the problem. (Please note that .py files get removed by our email system, so if you have any, please rename them to a different extension.)
+
+Looking forward to your solution!
